@@ -65,4 +65,4 @@ Dev-режим: `cd backend && ./mvnw spring-boot:run` и `cd frontend && npm ru
 
 ## История работы с AI
 
-Файл `docs/ai-history.md` — пересказ диалога с ассистентом (Copilot в VS Code). Полная выгрузка чата из VS Code («Export Chat») недоступна из прототипа; её нужно приложить отдельно.
+Файл `docs/ai-history.md` — пересказ диалога с ассистентом (Copilot в VS Code)
